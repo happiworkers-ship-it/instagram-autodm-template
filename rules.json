@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Free guide",
+    "on": true,
+    "keywords": [
+      "GUIDE"
+    ],
+    "match": "exact",
+    "comments": true,
+    "dms": true,
+    "posts": [],
+    "message": "Hey {first_name}! Here's your free guide 👇\n\nIt takes 5 minutes. Tell me what you think 💛",
+    "button_title": "Get my guide",
+    "button_url": "https://example.com/your-free-guide",
+    "opener": "Hey {first_name}! Want my free guide?\n\nTap below and I'll send you the link 👇",
+    "check_in": "Hey {first_name}! Did you get a chance to read the guide? 💛\n\nWhat did you think?",
+    "success_replies": [
+      "Check your DMs 👀",
+      "Just sent it over 🔥",
+      "Sent! Not in your DMs? Message me {keyword} 💛",
+      "Done 📩 Check your DMs"
+    ],
+    "fallback_replies": [
+      "@{username} I couldn't DM you 🙈 Message me {keyword} and I'll send it straight over!",
+      "@{username} your DMs seem closed 🙈 DM me {keyword} and it's yours 💛"
+    ]
+  },
+  {
+    "name": "Book a call",
+    "on": false,
+    "keywords": [
+      "CALL"
+    ],
+    "match": "exact",
+    "comments": true,
+    "dms": true,
+    "posts": [],
+    "message": "Hey {first_name}! Here's where to book your call 👇\n\nPick a time that suits you 💛",
+    "button_title": "Book my call",
+    "button_url": "https://example.com/book-a-call",
+    "check_in": "Hey {first_name}! Did you get a chance to book your call? 💛\n\nAny questions, just reply here.",
+    "success_replies": [
+      "Check your DMs 👀",
+      "Sent! Not in your DMs? Message me {keyword} 💛"
+    ],
+    "fallback_replies": [
+      "@{username} I couldn't DM you 🙈 Message me {keyword} and I'll send it straight over!"
+    ]
+  }
+]
